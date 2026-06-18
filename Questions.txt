@@ -1,0 +1,40 @@
+1.	Pandas Series from the list [10, 20, 30, 40]. 
+2.	Series from the list [100, 200, 300] using the index labels ['a', 'b', 'c']. 
+3.	Series from the dictionary {'x': 5, 'y': 10, 'z': 15}. 
+4.	Display the value corresponding to index 'y' from {'x': 5, 'y': 10, 'z': 15} Series. 
+5.	DataFrame of Names , Age , City. 
+6.	Names , Age , City DataFrame using a list of lists. 
+7.	Display only the Name column Names , Age , City. 
+8.	Display only the Name and City columns Names , Age , City. 
+9.	Display the first two rows of Names , Age , City using .loc. 
+10.	Display the third row of Names , Age , City using .iloc. 
+11.	Add a new column called Marks with values [78, 85, 90, 67] in Names , Age , City. 
+12.	Add a new column called Course with values ['Python', 'Java', 'Python', 'Data Science'] in Names , Age , City. 
+13.	Remove the City column from the DataFrame Names , Age , City. 
+14.	Remove the row with index 1 of Names , Age , City. 
+15.	Display all students whose age is greater than 22 from Names , Age , City. 
+16.	Display all students whose city is 'Pune' from Names , Age , City. 
+17.	Display students whose age is greater than 21 and city is 'Delhi'. 
+18.	Read the file students.csv and display the first 3 rows. 
+19.	Read students.csv and display only the Name and Marks columns. 
+20.	Read students.xlsx and display:   •	first 5 rows, •	shape,    •	column names, •	data types. 
+21.	Find the number of rows and columns in students.csv. 
+22.	Find the maximum and minimum values of the Marks column of students.csv. 
+23.	Find the average of the Marks column of students.csv. 
+24.	Display all information about the DataFrame using a single command from students.csv. 
+25.	Create a DataFrame with missing values and display all missing values using isnull(). 
+26.	Count the number of missing values in each column from students.csv. 
+27.	Check whether each column contains any missing values from students.csv. 
+28.	Fill the missing values in the Age column with the average age in students.csv. 
+29.	Fill the missing values in the Marks column with 0 in students.csv. 
+30.	Remove all rows containing missing values from students.csv. 
+31.	Product DataFrame from the given CSV data. 
+32.	Display only the products belonging to the Electronics category. 
+33.	Display products whose price is greater than 10000. 
+34.	Find the average price of all products. 
+35.	Find the most expensive product. 
+36.	Find the least expensive product. 
+37.	Display products whose quantity is greater than 7. 
+38.	Add a new column Total_Price equal to Price × Quantity. 
+39.	Display only the Product and Total_Price columns. 
+40.	Find the total quantity of all products available in the store. 
